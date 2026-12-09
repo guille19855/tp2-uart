@@ -24,3 +24,6 @@ desktop.ini
 # Documentos (PDFs, Word) - no se versionan
 *.pdf
 *.docx
+
+# Excepcion: el informe final del TP2 si se versiona
+!docs/Informe_TP2_UART.pdf
